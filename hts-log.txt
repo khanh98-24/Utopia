@@ -1,0 +1,24 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 25 Nov 2025 21:30:22 at https://utopia.com.vn/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://utopia.com.vn/ -O1 "C:\HTTRACKBDS\BDS" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:31:29	Error: 	"Forbidden" (403) at link https://utopia.com.vn/xmlrpc.php?rsd (from https://utopia.com.vn/)
+21:31:40	Error: 	"Not Found" (404) at link https://utopia.com.vn/index.php/wp-json/oembed/1.0/embed?url=https%3A%2F%2Futopia.com.vn%2Fen%2F (from https://utopia.com.vn/en/)
+21:31:40	Error: 	"Not Found" (404) at link https://utopia.com.vn/index.php/wp-json/oembed/1.0/embed?url=https%3A%2F%2Futopia.com.vn%2Fen%2F&format=xml (from https://utopia.com.vn/en/)
+21:31:40	Error: 	"Not Found" (404) at link https://utopia.com.vn/Trident/ (from https://utopia.com.vn/wp-content/plugins/3d-flipbook-dflip-lite/assets/js/dflip.min.js?ver=2.3.75)
+21:31:40	Warning: 	Moved Permanently for https://utopia.com.vn/chrome-extension://
+21:31:40	Warning: 	Redirected link is identical because of 'URL Hack' option: https://utopia.com.vn/chrome-extension:// and https://utopia.com.vn/chrome-extension:/
+21:31:40	Warning: 	File has moved from https://utopia.com.vn/chrome-extension:// to https://utopia.com.vn/chrome-extension:/
+21:31:40	Error: 	"Not Found" (404) at link https://utopia.com.vn/l (from https://utopia.com.vn/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5)
+21:31:40	Error: 	"Not Found" (404) at link https://utopia.com.vn/e (from https://utopia.com.vn/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5)
+21:31:40	Error: 	"Not Found" (404) at link https://utopia.com.vn/t.params.url (from https://utopia.com.vn/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5)
+21:31:40	Error: 	"Not Found" (404) at link https://utopia.com.vn/-negative.svg (from https://utopia.com.vn/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.28.4)
+21:31:40	Error: 	"Not Found" (404) at link https://utopia.com.vn/OPR/ (from https://utopia.com.vn/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.28.4)
+21:31:40	Error: 	"Not Found" (404) at link https://utopia.com.vn/window.location.href (from https://utopia.com.vn/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.28.4)
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 18 seconds : 215 links scanned, 203 files written (64507804 bytes overall) [63089883 bytes received at 808844 bytes/sec], 3005865 bytes transferred using HTTP compression in 69 files, ratio 33%, 9.6 requests per connection
+(10 errors, 3 warnings, 0 messages)
